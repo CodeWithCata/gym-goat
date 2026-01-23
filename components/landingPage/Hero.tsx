@@ -37,9 +37,9 @@ export default function Hero({
           <a href="/login" className="rounded-lg bg-emerald-600 px-8 py-4 font-semibold text-lg shadow-lg shadow-emerald-600/20 transition-all hover:scale-105 hover:bg-emerald-700">
             {ctaPrimary}
           </a>
-          <button className="rounded-lg border border-zinc-700 bg-zinc-800 px-8 py-4 font-semibold text-lg transition-all hover:scale-105 hover:bg-zinc-700">
+          <a href="/informations" className="rounded-lg border border-zinc-700 bg-zinc-800 px-8 py-4 font-semibold text-lg transition-all hover:scale-105 hover:bg-zinc-700">
             {ctaSecondary}
-          </button>
+          </a>
         </div>
 
       </div>
